@@ -1,0 +1,25 @@
+{
+    "name": "com.wtfgames.hephaestus.grid.hex.editor.tests",
+    "rootNamespace": "WTFGames.Hephaestus.Grid.Hex.Tests",
+    "references": [
+        "com.wtfgames.hephaestus.grid",
+        "com.wtfgames.hephaestus.grid.hex",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
