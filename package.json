@@ -1,0 +1,26 @@
+{
+  "name": "com.wtfgames.hephaestus.grid.hex",
+  "version": "1.0.0",
+  "displayName": "Hephaestus Grid Hex",
+  "description": "Hephaestus Grid Hex is a part of the Hephaestus framework: a hexagonal grid implementation for Hephaestus Grid, with flat-top and pointy-top layouts and a vertical squash for side-view floors.",
+  "license": "MPL-2.0",
+  "unity": "2022.3",
+  "keywords": [
+    "unity",
+    "framework",
+    "grid",
+    "hex",
+    "hexagon"
+  ],
+  "author": {
+    "name": "WTFGames",
+    "email": "serhii.chechui@gmail.com",
+    "url": "https://github.com/serhii-chechui/HephaestusGridHex"
+  },
+  "dependencies": {
+    "com.wtfgames.hephaestus.grid": "1.1.0"
+  },
+  "publishConfig": {
+    "registry": "https://upm.wtfgames.com.ua/"
+  }
+}
