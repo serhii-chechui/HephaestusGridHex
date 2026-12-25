@@ -2,13 +2,12 @@
 
 All notable changes to this project will be documented in this file in accordance with the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) guidelines.
 
-## [Unreleased]
+## [1.0.0] - 2026-12-25
 
 ### Changed
 
-- Relicensed from `GPL-3.0-or-later` to `MPL-2.0`.
-
-## [1.0.0] - 2026-11-26
+- Licensed under `MPL-2.0`.
+- Requires `com.wtfgames.hephaestus.grid` `1.1.0`.
 
 ### feat
 - `HexGridLayout` for flat-top and pointy-top hexes with a vertical squash for side-view floors.
