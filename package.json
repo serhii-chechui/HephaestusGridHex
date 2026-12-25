@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "displayName": "Hephaestus Grid Hex",
   "description": "Hephaestus Grid Hex is a part of the Hephaestus framework: a hexagonal grid implementation for Hephaestus Grid, with flat-top and pointy-top layouts and a vertical squash for side-view floors.",
-  "license": "GPL-3.0-or-later",
+  "license": "MPL-2.0",
   "unity": "2022.3",
   "keywords": [
     "unity",
